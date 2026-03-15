@@ -1,0 +1,23 @@
+{
+  "name": "depmissing",
+  "version": "1.0.0",
+  "description": "CLI tool to detect imports used in source code but missing from package.json",
+  "main": "src/cli/index.js",
+  "bin": {
+    "depmissing": "./src/cli/index.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "dependency",
+    "diagnostics",
+    "node",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/parser": "^7.29.0"
+  }
+}
